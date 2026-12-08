@@ -1,0 +1,10 @@
+{
+  "title": "Sohbet",
+  "open": "Sohbeti aç",
+  "close": "Sohbeti kapat",
+  "placeholder": "Bir mesaj yazın",
+  "send": "Gönder",
+  "not_sent": "Bu mesaj gönderilemedi.",
+  "no_reply": "Şu anda yanıt yok.",
+  "cut_off": "Bu yanıt yarıda kesildi."
+}
