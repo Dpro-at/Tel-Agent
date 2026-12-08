@@ -1,0 +1,21 @@
+{
+  "title": "Parolanızı sıfırlayın",
+  "body": "Kullanıcı adınızı girin. Bu adla bir hesap varsa, hesaba kayıtlı e-posta adresine altı haneli bir kod gönderilir.",
+  "username": "Kullanıcı adı",
+  "send": "Kodu gönder",
+  "send_offline": "Sunucuya ulaşılamıyor",
+  "privacy_note": "Hesap var olsun ya da olmasın ekranda aynı şey yazar. Size söyleseydi, soran herkese de söylemiş olurdu.",
+  "back": "Girişe dön",
+  "self_hosted": "Kendi sunucunuzda · hiçbir şey bu makineden çıkmaz",
+  "limit_label": "Çok fazla istek",
+  "limit_title": "Bu hesap beş kez kod istedi",
+  "limit_body": "On beş dakika boyunca kod gönderilmez. Daha önce gönderilen kodlar, süreleri dolana kadar geçerli kalır.",
+  "limit_retry_at": "{time} itibarıyla yeniden isteyebilirsiniz",
+  "no_mail_title": "Bu kurulum e-posta gönderemiyor",
+  "no_mail_body": "Yapılandırılmış bir posta sunucusu yok, bu yüzden kodun gönderilebileceği bir yer de yok. Bir yönetici parolayı doğrudan makinenin üzerinde sıfırlar:",
+  "no_mail_hint": "Komut yeni parolayı yalnızca bir kez gösterir. Parola kaydedilmez ve tekrar görüntülenemez.",
+  "no_mail_settings": "Ayarlar'dan bir posta sunucusu yapılandırın",
+  "offline_title": "Bu tarayıcı Tel-Agent sunucunuza ulaşamıyor",
+  "offline_body": "{host} adresinden yanıt yok. Makine hâlâ çalışıyorsa aramalarınız etkilenmez; bu, sizinle makine arasındaki bir ağ sorunudur. İş ağında olduğunuzdan veya VPN'e bağlı olduğunuzdan emin olun.",
+  "offline_retry": "Bağlantıyı yeniden dene"
+}
