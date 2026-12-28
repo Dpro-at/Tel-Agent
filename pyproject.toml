@@ -36,7 +36,7 @@ dependencies = [
     # AES-GCM for credentials at rest (B9.2). The `cryptography` wheel carries the
     # audited primitives; nothing in this repository implements a cipher.
     # Capped at <51 to prevent unattended major upgrades from silently changing primitives.
-    "cryptography>=43.0,<51",
+    "cryptography>=43.0,<52",
     # The Discord gateway and Slack Socket Mode are WebSocket clients (Milestone 3).
     # Already present through `uvicorn[standard]`, but an import this repository
     # makes is a dependency this repository declares - a transitive extra is one
